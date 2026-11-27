@@ -1,0 +1,3 @@
+[submodule "chisel-book"]
+	path = chisel-book
+	url = https://github.com/schoeberl/chisel-book.git
