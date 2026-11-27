@@ -10,7 +10,8 @@
       "extensions": [
         "scalameta.metals",
         "scala-lang.scala",
-        "mshr-h.veriloghdl"
+        "mshr-h.veriloghdl",
+        "surfer-project.surfer"
       ],
       "settings": {
         "metals.javaHome": "/usr/lib/jvm/temurin-17-jdk-amd64"
